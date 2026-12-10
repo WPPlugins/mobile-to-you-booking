@@ -1,0 +1,18 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mobile-to-you/booking",
+	"version": "1.0.4",
+	"title": "Mobile to You Booking",
+	"category": "widgets",
+	"icon": "car",
+	"description": "Booking form for mobile visits. Customers enter their address first and only see times you can drive to.",
+	"keywords": [ "booking", "appointment", "mobile", "schedule" ],
+	"textdomain": "mobile-to-you-booking",
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "file:./index.js"
+}
